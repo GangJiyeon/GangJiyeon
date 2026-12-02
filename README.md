@@ -8,7 +8,4 @@
 </div>
 
 
-
-
-
-
+👉 portfolio: https://gangjiyeon.github.io/me.portfolio/?lang=en
