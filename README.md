@@ -7,8 +7,7 @@
   </a>
 </div>
 
-[
-](https://gangjiyeon.github.io/me.portfolio/?lang=en)
+
 
 
 
