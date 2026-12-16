@@ -8,4 +8,9 @@
 </div>
 
 
-👉 portfolio: https://gangjiyeon.github.io/me.portfolio/?lang=en
+
+<br>
+
+👉 portfolio: https://gangjiyeon.github.io/me.portfolio/?lang=en          
+👉 resume: [Jiyeon_Kang_LinkedIn.pdf](https://github.com/user-attachments/files/36438714/Jiyeon_Kang_LinkedIn.pdf)
+
