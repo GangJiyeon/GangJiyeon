@@ -1,4 +1,9 @@
+### Jiyeon Kang (Sally)
+Backend Engineer · Life Science
 
+👉 [Portfolio](https://gangjiyeon.github.io/me.portfolio/) · [LinkedIn](https://www.linkedin.com/in/jiyeon-kang-1bba6b392/)
+
+<br>
 
 <!-- GitAnimals -->
 <div align="left">
@@ -6,9 +11,3 @@
     <img src="https://render.gitanimals.org/farms/GangJiyeon" width="300" height="150"/>
   </a>
 </div>
-
-
-
-<br>
-
-👉 
