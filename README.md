@@ -16,7 +16,7 @@
 [Portfolio](https://gangjiyeon.github.io/me.portfolio) · [LinkedIn](https://linkedin.com/in/jiyeon-kang-1bba6b392) · wldus23967@gmail.com
 
 <br>
-<br>
+
 
 ### Experience
 
@@ -31,7 +31,7 @@
 - SQLD · TOEIC 830
 
 <br>
-<br>
+
 
 ### Projects
 
@@ -43,7 +43,7 @@ KRAS G12D 약물 반응 시뮬레이션·검증 하네스
 - 연결식 미보정 → 배수·기울기 25조합 민감도 격자, 하네스 가드로 결함 누출 50% → 0%
 - `Python` `NumPy` `SciPy` `scikit-learn` `RDKit`
 
-<br>
+
 
 #### [NutriSnap](https://github.com/GangJiyeon/NutriSnap-ML)
 음식 인식 기반 건강관리 앱 · 팀 프로젝트 (담당: ML 전체, 백엔드 REST API)
@@ -54,7 +54,7 @@ KRAS G12D 약물 반응 시뮬레이션·검증 하네스
 - 단일 음식 학습 데이터로 다중 플레이트 검출 한계 확인
 - `Python` `PyTorch` `ONNX` `FastAPI` `Spring Boot` `Docker` `AWS EC2`
 
-<br>
+
 
 #### [BOA](https://github.com/GangJiyeon/BOA)
 AI 뷰티 키오스크 · 캡스톤 디자인 · 4인 팀 (담당: 계정·개인정보, 헤어 합성, 메이크업 스튜디오)
