@@ -38,9 +38,11 @@
 #### [MAPK-Harness](https://github.com/GangJiyeon/MAPK-Harness)
 KRAS G12D 약물 반응 시뮬레이션·검증 하네스
 
-- Kholodenko2000 ODE 재현·COPASI 대조 및 Gillespie SSA 구현
-- 특허 기반 세포 pERK IC50 RF 84종, R² 0.69 / Spearman 0.76, 범위 밖 거절
-- 연결식 미보정 → 배수·기울기 25조합 민감도 격자, 하네스 가드로 결함 누출 50% → 0%
+- Kholodenko2000 ODE 직접 구현, 원본 SBML 대비 최대차 9.80e-7 nM / Gillespie SSA 직접 구현
+- 특허 기반 세포 pERK IC50 RF 84종, R² 0.708 / Spearman 0.780, 6단계 도메인 거절 시 수치 미반환
+- 계약 검사 12개로 위반 시 결과 폐기, 테스트 108개 (Python 78 + 프런트 30)
+- 적응형 정책 주입 고장 검출 100% / 누출 0% (기준선 fixed_workflow 50% / 50%)
+- 연결부 미보정 → 배수·기울기 25조합 민감도 격자로 범위 보고
 - `Python` `NumPy` `SciPy` `scikit-learn` `RDKit`
 
 
