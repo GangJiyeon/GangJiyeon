@@ -12,7 +12,7 @@ I focus on reference comparison, regression tests, and reproducibility.
 ### Experience
 
 **Adfun** · Backend Developer · Nov 2022 – Jun 2023
-- Took over Busan's integrated admin system for cruise travel agencies and worked solo on its migration from Classic ASP + Node.js to Flask (until leaving the company)
+- Took over Busan's integrated admin system for cruise travel agencies and worked on its migration from Classic ASP + Node.js to Flask
 - Built the full FamilyOne international shipping API integration (Flask)
 - Integrated an SMS API (PHP, HMAC auth) / maintained the Rakuten Pay order API integration
 

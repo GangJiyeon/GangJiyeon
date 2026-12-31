@@ -23,7 +23,7 @@
 ### Experience
 
 **Adfun** · 백엔드 개발 · 2022.11 – 2023.06
-- 부산시 크루즈 여행사 통합 관리자 시스템 인수, Classic ASP + Node.js → Flask 이전 작업 단독 담당 (퇴사 시점까지)
+- 부산시 크루즈 여행사 통합 관리자 시스템 인수, Classic ASP + Node.js → Flask 이전 작업 담당
 - FamilyOne 해외배송 API 연동 전체 구현 (Flask)
 - SMS 발송 API 연동 (PHP, HMAC 인증) / 라쿠텐 페이 주문 API 유지보수
 
