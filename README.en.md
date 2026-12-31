@@ -33,7 +33,7 @@ AI beauty kiosk · Capstone · Team of 4 (my part: accounts and personal data, h
 - Google login, JWT access token (15 min) / refresh token (30 days, stored as a hash, rotated on every use), httpOnly cookies
 - Separate access rules for members, guests, and kiosks; guest results deleted after 7 days; original face photos not stored
 - Restored the original face after AI changed it, using 468-landmark alignment and Laplacian blending; 1 paid call per style (0 for the 32 colors)
-- 54 tests; 4 automatic reject rules set from 150 syntheses across 30 faces
+- 54 tests; 150+ hair syntheses checked by eye; 4 automatic reject rules
 - `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `JWT` `OpenCV` `Docker`
 
 #### [NutriSnap](https://github.com/GangJiyeon/NutriSnap-ML)
