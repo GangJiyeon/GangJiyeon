@@ -48,13 +48,14 @@ AI 뷰티 키오스크 · 캡스톤 디자인 · 4인 팀 (담당: 계정·개�
 - `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `JWT` `OpenCV` `Docker`
 
 #### [NutriSnap](https://github.com/GangJiyeon/NutriSnap-ML)
-음식 인식 기반 건강관리 앱 · 팀 프로젝트 (담당: ML 전체, 백엔드 REST API)
+음식 인식 기반 건강관리 앱 · 2인 팀 (담당: ML 전체, 백엔드 REST API)<br>
+[ML 레포](https://github.com/GangJiyeon/NutriSnap-ML) · [백엔드 레포](https://github.com/GangJiyeon/nutrisnap-backend) (팀 레포 비공개, 담당 코드만 공개)
 
 - 추론 서버 Docker 이미지 10.2GB → 732MB, 1 vCPU 서버 서빙
 - 푸시 시 테스트·배포 자동화 (GitHub Actions)
 - AIHub 9.3만 장으로 YOLOv8n 파인튜닝 및 ONNX 변환, mAP50 97.0
 - 전처리·NMS 직접 구현, 검증 200장에서 Ultralytics와 266박스 전부 일치
-- 단일 음식 학습 데이터로 인한 다중 음식 사진 검출 한계 확인
+- 피드·댓글·공유 링크 엔드포인트 14개 구현, 이미지 조회 N+1 제거 (페이지당 쿼리 2회)
 - `Python` `FastAPI` `Spring Boot` `ONNX` `PyTorch` `Docker` `AWS EC2`
 
 #### [MAPK-Harness](https://github.com/GangJiyeon/MAPK-Harness)

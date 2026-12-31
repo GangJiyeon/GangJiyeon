@@ -37,13 +37,14 @@ AI beauty kiosk · Capstone · Team of 4 (my part: accounts and personal data, h
 - `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `JWT` `OpenCV` `Docker`
 
 #### [NutriSnap](https://github.com/GangJiyeon/NutriSnap-ML)
-Health app with food recognition · Team project (my part: all ML, backend REST API)
+Health app with food recognition · Team of 2 (my part: all ML, backend REST API)<br>
+[ML repo](https://github.com/GangJiyeon/NutriSnap-ML) · [Backend repo](https://github.com/GangJiyeon/nutrisnap-backend) (team repo is private; only my code is public)
 
 - Reduced the inference server Docker image from 10.2GB to 732MB, served on 1 vCPU
 - Automated tests and deployment on push (GitHub Actions)
 - Fine-tuned YOLOv8n on 93K AIHub images and converted it to ONNX, mAP50 97.0
 - Wrote preprocessing and NMS by hand; all 266 boxes matched Ultralytics on 200 validation images
-- Found a limit: trained on single-food images, so detection is weak on photos with several foods
+- Built 14 endpoints for feeds, comments, and share links; removed N+1 image queries (2 queries per page)
 - `Python` `FastAPI` `Spring Boot` `ONNX` `PyTorch` `Docker` `AWS EC2`
 
 #### [MAPK-Harness](https://github.com/GangJiyeon/MAPK-Harness)
